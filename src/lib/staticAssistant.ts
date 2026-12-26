@@ -78,7 +78,7 @@ export function staticAssistantAnswer(question: string, history: string[] = []):
     };
   if (/proyek|project|karya|kedatangan|setorg|berdua|bara|tender|chatbot|demo|sundalang|orkestra/.test(q))
     return {
-      text: "Karyanya banyak: Kedatangan dan SETORG yang live, orkestra multi-agen AI, Berdua, platform data tender, browser Bara, SundaLang, demo website dan chatbot UMKM, sampai proyek database terdistribusi dan klasifikasi buah. Semuanya tercatat di bagian Karya.",
+      text: "Karyanya banyak: Kedatangan dan SETORG yang live, orkestra multi-agen AI, Berdua, platform data tender, browser Hampa, SundaLang, demo website dan chatbot UMKM, sampai proyek database terdistribusi dan klasifikasi buah. Semuanya tercatat di bagian Karya.",
       source: "fallback",
       relatedSection: "projects",
     };

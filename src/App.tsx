@@ -694,14 +694,14 @@ export default function App() {
           </div>
           <div className="service-grid">
             {[
-              ["Chatbot FAQ UMKM", "Chatbot tanya-jawab katalog, harga, dan jam buka untuk toko kecil. Katalognya bisa diganti sendiri dalam lima menit.", "https://dikri-shadow.github.io/chatbot-faq-umkm/"],
-              ["Template landing page UMKM", "Kerangka satu halaman untuk usaha lokal: katalog singkat, jam buka, lokasi, dan tombol WhatsApp.", "https://dikri-shadow.github.io/landing-umkm-template/"],
-              ["Kalkulator harga jasa", "Hitung harga jasa dari waktu, biaya, dan margin, biar tidak asal tembak angka ke pelanggan.", "https://dikri-shadow.github.io/kalkulator-harga-jasa/"],
-              ["Workflow n8n UMKM", "Alur otomasi n8n untuk pencatatan order toko, siap diimpor dan disesuaikan tanpa kredensial bawaan.", "https://github.com/Dikri-Shadow/n8n-workflow-umkm"],
-              ["Agent Receipt", "Tanda terima kerja agen AI yang bisa diverifikasi: hash tugas, bukti hasil, dan rantai hash. Python tanpa dependensi.", "https://github.com/Dikri-Shadow/agent-receipt"],
-              ["Agent Skill Sync", "Sinkronisasi file skill agen AI dari repo GitHub dengan verifikasi hash dan mode cek pembaruan.", "https://github.com/Dikri-Shadow/agent-skill-sync"],
-              ["DM Promo Scorer", "Skor risiko spam pesan promosi 0 sampai 100 beserta saran perbaikannya, Python tanpa dependensi.", "https://github.com/Dikri-Shadow/dm-promo-scorer"],
-              ["Katalog Chatbot CSV ke JSON", "Ubah CSV produk toko jadi JSON katalog chatbot, lengkap dengan laporan baris yang ditolak.", "https://github.com/Dikri-Shadow/katalog-chatbot-csv-json"],
+              ["Chatbot FAQ UMKM", "Chatbot tanya-jawab katalog, harga, dan jam buka untuk toko kecil. Katalognya bisa diganti sendiri dalam lima menit.", "https://yiaw.github.io/chatbot-faq-umkm/"],
+              ["Template landing page UMKM", "Kerangka satu halaman untuk usaha lokal: katalog singkat, jam buka, lokasi, dan tombol WhatsApp.", "https://yiaw.github.io/landing-umkm-template/"],
+              ["Kalkulator harga jasa", "Hitung harga jasa dari waktu, biaya, dan margin, biar tidak asal tembak angka ke pelanggan.", "https://yiaw.github.io/kalkulator-harga-jasa/"],
+              ["Workflow n8n UMKM", "Alur otomasi n8n untuk pencatatan order toko, siap diimpor dan disesuaikan tanpa kredensial bawaan.", "https://github.com/yiaw/n8n-workflow-umkm"],
+              ["Agent Receipt", "Tanda terima kerja agen AI yang bisa diverifikasi: hash tugas, bukti hasil, dan rantai hash. Python tanpa dependensi.", "https://github.com/yiaw/agent-receipt"],
+              ["Agent Skill Sync", "Sinkronisasi file skill agen AI dari repo GitHub dengan verifikasi hash dan mode cek pembaruan.", "https://github.com/yiaw/agent-skill-sync"],
+              ["DM Promo Scorer", "Skor risiko spam pesan promosi 0 sampai 100 beserta saran perbaikannya, Python tanpa dependensi.", "https://github.com/yiaw/dm-promo-scorer"],
+              ["Katalog Chatbot CSV ke JSON", "Ubah CSV produk toko jadi JSON katalog chatbot, lengkap dengan laporan baris yang ditolak.", "https://github.com/yiaw/katalog-chatbot-csv-json"],
             ].map(([title, desc, href]) => (
               <article key={title} className="service-card">
                 <h3>{title}</h3>

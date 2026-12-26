@@ -98,11 +98,11 @@ export const capabilities: Capability[] = [
     level: "Pengalaman proyek",
     summary: "Aplikasi desktop ringan yang hemat memori.",
     evidence: [
-      "Bara, browser desktop Rust dan WebView2 yang jalan di laptop sendiri",
+      "Hampa, browser desktop Rust dan WebView2 yang jalan di laptop sendiri",
       "Shell di bawah 1 MB dengan tab tidur hemat RAM",
     ],
     relatedExperience: [],
-    relatedProjects: ["Bara"],
+    relatedProjects: ["Hampa"],
     status: "verified",
   },
   {

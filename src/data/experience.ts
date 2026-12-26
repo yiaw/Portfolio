@@ -5,11 +5,11 @@ export const experience = [
     period: "2026",
     items: [
       "Kedatangan, undangan digital 6 tema yang live dan dipakai acara sungguhan",
-      "SETORG, platform QRIS DANA untuk usaha kecil, live di setorg.app",
+      "SETORG Tender, intelijen tender IT pemerintah, live di setorg.app",
       "Orkestra multi-agen AI, puluhan agen terkoordinasi sebagai satu komputer kerja",
       "Berdua, aplikasi chat dan video call pribadi web dan Android",
       "Platform data tender Indonesia dari belasan LPSE",
-      "Bara, browser desktop ringan Rust, dan SundaLang, bahasa pemrograman berbahasa Sunda",
+      "Hampa, browser desktop ringan Rust, dan SundaLang, bahasa pemrograman berbahasa Sunda",
       "10 demo landing page usaha lokal dan demo chatbot toko, berlabel contoh dengan jujur",
     ],
   },

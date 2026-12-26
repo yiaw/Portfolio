@@ -10,7 +10,7 @@ export const profile = {
   focus: ["Website", "Otomasi", "Eksperimen"],
 };
 export const socials = {
-  github: "https://github.com/Dikri-Shadow",
+  github: "https://github.com/yiaw",
 };
 export const site = {
   url: "https://dikri.pages.dev/",

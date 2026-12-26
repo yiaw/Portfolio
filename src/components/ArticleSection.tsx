@@ -198,7 +198,7 @@ export function ArticleSection() {
           <ol>
             <li>
               <a href={socials.github} target="_blank" rel="noopener noreferrer">
-                Profil GitHub Dikri-Shadow
+                Profil GitHub yiaw
               </a>
             </li>
             <li>
@@ -215,7 +215,7 @@ export function ArticleSection() {
               ))}
             <li>
               <a
-                href="https://github.com/Dikri-Shadow/SundaLang"
+                href="https://github.com/yiaw/SundaLang"
                 target="_blank"
                 rel="noopener noreferrer"
               >
