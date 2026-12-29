@@ -33,7 +33,7 @@ const nav = [
   ["contact", "Kontak"],
 ] as const;
 const publicProjects = projects.filter((project) => !project.placeholder);
-const featuredOrder = ["kedatangan", "setorg", "orkestra-multi-agen", "berdua", "demo-landing-umkm", "demo-chatbot-toko", "sundalang"];
+const featuredOrder = ["bara", "setorg-muse", "duan", "hiji", "setorg", "kedatangan", "demo-chatbot-toko"];
 const featuredProjects = publicProjects
   .filter((p) => p.featured)
   .sort((a, b) => featuredOrder.indexOf(a.id) - featuredOrder.indexOf(b.id));

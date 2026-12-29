@@ -17,5 +17,5 @@ export const site = {
   url: "https://dikri.pages.dev/",
   title: "Dikriana, Portofolio Pribadi",
   description:
-    "Karya dan eksperimen Dikriana: undangan digital Kedatangan yang sudah live, demo website dan chatbot usaha lokal Sukabumi, SundaLang, dan alat open source yang bisa dicoba langsung.",
+    "Karya dan eksperimen Dikriana: browser Hampa dan alat open source yang sudah dirilis, Kedatangan yang masih dalam pengembangan, demo website dan chatbot usaha lokal Sukabumi, SundaLang, dan alat open source yang bisa dicoba langsung.",
 };

@@ -3,7 +3,7 @@ export const portfolioKnowledge = {
     name: "Dikriana",
     role: "Mahasiswa Teknik Informatika",
     summary:
-      "Mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi, latar belakang Teknik Komputer dan Jaringan, pengalaman magang IT Support, dan membangun produk web yang sudah live seperti undangan digital Kedatangan.",
+      "Mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi, latar belakang Teknik Komputer dan Jaringan, pengalaman magang IT Support, dan membangun produk web dan alat AI; undangan digital Kedatangan masih dalam pengembangan.",
     institution: "Universitas Muhammadiyah Sukabumi",
     availability: "Fokus kuliah sambil membangun dan memamerkan karya dan eksperimen",
     email: "dikriana3@gmail.com",
@@ -15,7 +15,7 @@ export const portfolioKnowledge = {
       organization: "Proyek pribadi, Kedatangan dan demo UMKM Sukabumi",
       period: "2026",
       activities: [
-        "Kedatangan live di kedatangan.my.id dengan 6 tema, RSVP, dan Google Maps",
+        "Kedatangan masih dalam pengembangan dan belum jadi, dengan 6 tema, RSVP, dan Google Maps yang sedang dibangun",
         "10 demo landing page usaha lokal Sukabumi berlabel contoh",
         "Demo chatbot toko dengan alur order sampai ringkasan admin",
         "SundaLang, bahasa pemrograman Sunda dengan interpreter sendiri",
@@ -54,7 +54,7 @@ export const portfolioKnowledge = {
     ],
   },
   projects: [
-    "Kedatangan, undangan digital pernikahan berbasis website yang live di kedatangan.my.id dengan 6 tema, RSVP, ucapan, dan Google Maps.",
+    "Kedatangan, undangan digital pernikahan berbasis website yang masih dalam tahap pengembangan dan belum jadi; 6 tema, RSVP, ucapan, dan Google Maps sedang dibangun dan diuji.",
     "Demo Landing Page UMKM Sukabumi, 10 demo landing page usaha lokal berlabel contoh di demo-umkm-sukabumi.ikerunt.workers.dev.",
     "Demo Chatbot Toko, simulasi chatbot katalog dan order untuk UMKM dengan workflow n8n.",
     "SundaLang, bahasa pemrograman Sunda loma Sukabumi dengan interpreter Node.js, repo publik di GitHub.",

@@ -12,7 +12,7 @@ Live at [dikri.pages.dev](https://dikri.pages.dev/), mirrored on GitHub Pages.
 
 15 recorded works, including:
 
-- **Kedatangan**, a six-theme digital wedding invitation that is live and used for real events
+- **Kedatangan**, a six-theme digital wedding invitation still in development, not finished yet
 - **SETORG**, a QRIS payment platform for small businesses, live at setorg.app
 - **Multi-Agent AI Orchestra**, a coordination system for dozens of AI agents
 - **Berdua**, a private web and Android chat and video call app

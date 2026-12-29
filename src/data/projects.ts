@@ -6,12 +6,12 @@ export const projects: Project[] = [
     slug: "kedatangan-undangan-digital",
     name: "Kedatangan",
     category: "Aplikasi web",
-    status: "Live",
+    status: "Dalam pengembangan",
     year: 2026,
     summary:
-      "Undangan digital yang sudah live dan dipakai acara sungguhan: 6 tema, RSVP, ucapan, nama tamu personal, dan Google Maps dalam satu tautan.",
+      "Undangan digital yang masih dalam tahap pengembangan dan belum jadi: 6 tema, RSVP, ucapan, nama tamu personal, dan Google Maps sedang dibangun dan diuji.",
     description:
-      "Produk undangan digital untuk pernikahan, khitanan, dan aqiqah. Tamu membuka undangan dari satu tautan, melihat countdown, galeri, dan lokasi acara, lalu mengonfirmasi kehadiran lewat RSVP. Nama tamu bisa dipersonalisasi per tautan, dan ada amplop digital untuk titip hadiah.",
+      "Produk undangan digital untuk pernikahan, khitanan, dan aqiqah yang masih dalam tahap pengembangan, belum selesai dan belum diluncurkan sebagai produk jadi. Tamu membuka undangan dari satu tautan, melihat countdown, galeri, dan lokasi acara, lalu mengonfirmasi kehadiran lewat RSVP. Nama tamu bisa dipersonalisasi per tautan, dan ada amplop digital untuk titip hadiah.",
     role: "Pembuat dan pengelola produk",
     stack: ["TypeScript", "Next.js", "Cloudflare"],
     challenges: [
@@ -20,7 +20,7 @@ export const projects: Project[] = [
     ],
     solutions: [
       "Satu mesin undangan dipakai semua tema, tema hanya mengganti tampilan.",
-      "Halaman demo dan contoh publik disediakan supaya pengunjung bisa mencoba langsung.",
+      "Contoh undangan dipakai buat pengujian selama pengembangan, bukan bukti produk sudah jadi.",
     ],
     highlights: [
       "6 tema undangan",
@@ -74,7 +74,7 @@ export const projects: Project[] = [
     liveUrl: "https://demo-umkm-sukabumi.ikerunt.workers.dev/",
     repositoryUrl: null,
     repositoryVisibility: "none",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/SundaLang",
     repositoryVisibility: "public",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -158,10 +158,10 @@ export const projects: Project[] = [
     slug: "setorg-tender",
     name: "SETORG",
     category: "Platform web",
-    status: "Live",
+    status: "Dalam pengembangan",
     year: 2026,
     summary:
-      "SETORG Tender, intelijen tender IT pemerintah: peluang tender yang relevan buat perusahaan, diringkas dan dipantau dari satu tempat.",
+      "SETORG, layanan B2B berbasis AI yang masih dalam pengembangan dan persiapan pilot: dimulai dari intelijen tender pemerintah dan audit visibilitas AI buat bisnis Indonesia.",
     description:
       "Perusahaan IT sering kelewatan tender pemerintah karena informasinya tersebar dan tenggatnya pendek. SETORG Tender mengumpulkan peluang tender IT, menyaring yang relevan, dan merangkumnya supaya perusahaan bisa memutuskan ikut atau tidak dengan cepat. Modelnya pilot gratis 14 hari, lalu berlangganan per perusahaan.",
     role: "Pembuat dan pengelola produk",
@@ -174,7 +174,7 @@ export const projects: Project[] = [
       "Penyaringan relevansi per perusahaan dan ringkasan yang terstruktur.",
       "Pemantauan tenggat dan status peluang dari satu panel.",
     ],
-    highlights: ["Live di setorg.app", "Intelijen tender IT pemerintah", "Pilot gratis 14 hari", "Email domain sendiri"],
+    highlights: ["Situs setorg.app sudah tampil", "Layanan masih persiapan pilot", "Intelijen tender pemerintah", "Audit visibilitas AI"],
     screenshots: [],
     liveUrl: "https://setorg.app",
     repositoryUrl: null,
@@ -209,7 +209,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: null,
     repositoryVisibility: "private",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -238,7 +238,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: null,
     repositoryVisibility: "private",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -290,7 +290,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/hampa",
     repositoryVisibility: "public",
-    featured: false,
+    featured: true,
     placeholder: false,
   },
   {
@@ -449,7 +449,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/duan",
     repositoryVisibility: "public",
-    featured: false,
+    featured: true,
     placeholder: false,
   },
   {
@@ -470,7 +470,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/hiji",
     repositoryVisibility: "public",
-    featured: false,
+    featured: true,
     placeholder: false,
   },
   {
@@ -512,7 +512,7 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/setorg-muse",
     repositoryVisibility: "public",
-    featured: false,
+    featured: true,
     placeholder: false,
   },
 ];

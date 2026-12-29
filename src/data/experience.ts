@@ -4,7 +4,7 @@ export const experience = [
     organization: "Karya dan eksperimen pribadi",
     period: "2026",
     items: [
-      "Kedatangan, undangan digital 6 tema yang live dan dipakai acara sungguhan",
+      "Kedatangan, undangan digital 6 tema yang masih dalam pengembangan",
       "SETORG Tender, intelijen tender IT pemerintah, live di setorg.app",
       "Orkestra multi-agen AI, puluhan agen terkoordinasi sebagai satu komputer kerja",
       "Berdua, aplikasi chat dan video call pribadi web dan Android",

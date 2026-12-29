@@ -11,7 +11,7 @@ export const capabilities: Capability[] = [
     level: "Pengalaman proyek",
     summary: "Antarmuka berbasis komponen dengan tipe yang ketat.",
     evidence: [
-      "Kedatangan live di kedatangan.my.id, dibangun dengan TypeScript",
+      "Kedatangan, undangan digital dalam pengembangan, dibangun dengan TypeScript",
       "Portofolio ini dibangun dengan React dan TypeScript",
       "Halaman ini sendiri: mantra prosedural, kelabang 21 pasang kaki, tes otomatis sebelum rilis",
     ],
@@ -69,7 +69,7 @@ export const capabilities: Capability[] = [
     level: "Pengalaman proyek",
     summary: "Publikasi website statis dan produk web dengan domain sendiri.",
     evidence: [
-      "Kedatangan live di kedatangan.my.id",
+      "Kedatangan masih dalam pengembangan, belum jadi",
       "Demo UMKM live di Cloudflare Workers",
       "Portofolio ini live di dikri.pages.dev dan GitHub Pages",
     ],

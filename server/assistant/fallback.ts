@@ -39,7 +39,7 @@ export function deterministicAnswer(question: string): AssistantAnswer | null {
     };
   if (/skill|capabilit|kemampuan|strongest|bisa|what can/.test(q))
     return {
-      answer: "Bukti terkuat Dikriana adalah pengalaman praktis IT Support, produk Kedatangan yang live, demo web dan chatbot untuk UMKM, serta otomasi n8n dan video vertikal.",
+      answer: "Bukti terkuat Dikriana adalah pengalaman praktis IT Support, browser Hampa dan alat open source yang sudah dirilis, demo web dan chatbot untuk UMKM, serta otomasi n8n dan video vertikal. Kedatangan masih dalam pengembangan.",
       source: "fallback",
       relatedSection: "capabilities",
     };
@@ -75,7 +75,7 @@ export function deterministicAnswer(question: string): AssistantAnswer | null {
     };
   if (/project|proyek|repository|repo/.test(q))
     return {
-      answer: "Proyek yang sudah live: Kedatangan, undangan digital di kedatangan.my.id; 10 demo landing page UMKM Sukabumi berlabel contoh; demo chatbot toko dengan workflow n8n; dan SundaLang, bahasa pemrograman Sunda loma dengan repo publik. Detailnya ada di bagian Proyek.",
+      answer: "Yang sudah dirilis atau bisa dicoba: browser Hampa, Hiji, agent-skill-sync, 10 demo landing page UMKM Sukabumi berlabel contoh, demo chatbot toko dengan workflow n8n, dan SundaLang. Kedatangan dan SETORG masih dalam pengembangan. Detailnya ada di bagian Proyek.",
       source: "fallback",
       relatedSection: "projects",
     };
