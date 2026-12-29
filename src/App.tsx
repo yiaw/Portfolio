@@ -464,9 +464,11 @@ export default function App() {
           }, at)
           .to(slide, { clipPath: "inset(0% 0% 0% 0%)", ease: "none", duration: 1 }, at)
           .fromTo(slide.querySelector(".intro-word"),
-            { yPercent: 120, opacity: 0 }, { yPercent: 0, opacity: 1, ease: "none", duration: 0.7 }, at)
-          .to(slide.querySelector(".intro-word"),
+            { yPercent: 120, opacity: 0 }, { yPercent: 0, opacity: 1, ease: "none", duration: 0.7 }, at);
+        if (i < slides.length - 1) {
+          hero.to(slide.querySelector(".intro-word"),
             { yPercent: -160, opacity: 0, ease: "none", duration: 0.7 }, at + 0.8);
+        }
       });
       gsap.utils.toArray<HTMLElement>(".project-panel").forEach((panel, i, all) => {
         if (i === all.length - 1) return;
