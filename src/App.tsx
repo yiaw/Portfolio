@@ -720,6 +720,7 @@ export default function App() {
             </button>
             <div className="social-row">
               <LinkButton href={socials.github} label="GitHub" />
+              <LinkButton href={socials.linkedin} label="LinkedIn" />
               <LinkButton href={`mailto:${profile.email}`} label="Email" />
             </div>
           </div>

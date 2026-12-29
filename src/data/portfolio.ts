@@ -11,6 +11,7 @@ export const profile = {
 };
 export const socials = {
   github: "https://github.com/yiaw",
+  linkedin: "https://www.linkedin.com/in/dikriana",
 };
 export const site = {
   url: "https://dikri.pages.dev/",
