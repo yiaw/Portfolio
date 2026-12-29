@@ -84,6 +84,7 @@ export function CrawlerCanvas() {
         "h1,h2,h3,h4,p,a,button,li,dt,dd,span,figcaption,div,footer,header,label,strong,em,small",
       );
       els.forEach((el) => {
+        if (el.closest(".hero-driver")) return;
         let bg = "rgba(0, 0, 0, 0)";
         let node: HTMLElement | null = el;
         while (node && (bg === "rgba(0, 0, 0, 0)" || bg === "transparent")) {
@@ -108,6 +109,7 @@ export function CrawlerCanvas() {
         });
       });
       document.querySelectorAll<HTMLElement>("img").forEach((el) => {
+        if (el.closest(".hero-driver")) return;
         const r = el.getBoundingClientRect();
         if (r.width < 40 || r.height < 40) return;
         const y = r.top + window.scrollY;
