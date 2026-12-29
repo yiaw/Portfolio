@@ -405,22 +405,18 @@ export default function App() {
       slides.forEach((slide, i) => {
         if (i > 0) gsap.set(slide, { clipPath: "inset(100% 0% 0% 0%)" });
       });
+      // Mantra berjalan sendiri, tanpa scroll.
       const hero = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".hero-driver",
-          start: "top top",
-          end: "bottom bottom",
-          scrub: 0.15,
-          onUpdate: (self) => {
-            const next = self.progress > 0.85;
-            setIntroDone((prev) => (prev === next ? prev : next));
-            // Mantra aktif di 7,6 dari total timeline ~12,1.
-            const summoned = self.progress > 0.62;
-            setMantraActive((prev) => (prev === summoned ? prev : summoned));
-          },
+        onUpdate: () => {
+          const progress = hero.progress();
+          const next = progress > 0.85;
+          setIntroDone((prev) => (prev === next ? prev : next));
+          const summoned = progress > 0.62;
+          setMantraActive((prev) => (prev === summoned ? prev : summoned));
         },
       });
-      // Satu lingkaran mantra, digambar a sampai z mengikuti scroll:
+      hero.timeScale(1.5);
+      // Satu lingkaran mantra, digambar a sampai z berjalan sendiri:
       // inti dan cincin dalam, segitiga, cincin luar dan rune,
       // duri mata rantai darah, penyalaan, baru aktif.
       const mantra = slides[0];
@@ -586,19 +582,16 @@ export default function App() {
               
             </div>
             <div className="intro-slide intro-2">
-              <p className="intro-index" aria-hidden="true">01</p>
               <div className="intro-word">
                 <h2>Website.</h2>
               </div>
             </div>
             <div className="intro-slide intro-3">
-              <p className="intro-index" aria-hidden="true">02</p>
               <div className="intro-word">
                 <h2>Otomasi.</h2>
               </div>
             </div>
             <div className="intro-slide intro-4">
-              <p className="intro-index" aria-hidden="true">03</p>
               <div className="intro-word">
                 <p className="availability">{profile.availability}</p>
                 <h2>Dikriana.</h2>
