@@ -415,7 +415,7 @@ export default function App() {
           setMantraActive((prev) => (prev === summoned ? prev : summoned));
         },
       });
-      hero.timeScale(1.5);
+      hero.timeScale(2.6);
       // Satu lingkaran mantra, digambar a sampai z berjalan sendiri:
       // inti dan cincin dalam, segitiga, cincin luar dan rune,
       // duri mata rantai darah, penyalaan, baru aktif.
