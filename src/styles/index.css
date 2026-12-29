@@ -602,7 +602,7 @@ footer .brand { margin-right: 0; }
 }
 .intro-1 { background: #0a0a0a; } .intro-2, .intro-3, .intro-4 { background: transparent !important; }
 .intro-2, .intro-3 { color: #f2f2f2; }
-.intro-2 h2 { color: var(--red-bright); text-shadow: 8px 8px 0 rgba(255,30,38,.25); }
+.intro-2 h2 { color: #f5f5f5; text-shadow: 6px 6px 0 var(--red); letter-spacing: -0.01em; }
 .intro-3 h2 { color: #f2f2f2; text-shadow: 8px 8px 0 var(--red); }
 .intro-2 .intro-sub, .intro-3 .intro-sub { max-width: 34ch; font-size: clamp(1rem, 4.5vw, 1.4rem); line-height: 1.5; margin-top: 18px; }
 .centipede-canvas { opacity: 0; transition: opacity 0.8s ease; }
