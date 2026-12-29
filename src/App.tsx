@@ -542,7 +542,7 @@ export default function App() {
       <div className="progress" style={{ width: `${progress}%` }} aria-hidden="true" />
       <header className="nav-shell">
         <a className="brand" href="#home" onClick={() => setMenu(false)}>
-          <b>DIKRIOPEDIA</b>
+          <b>DIKRIPEDIA</b>
           <span>Portofolio</span>
         </a>
         <nav id="nav-utama" className={menu ? "open" : ""} aria-label="Navigasi utama">
@@ -801,7 +801,7 @@ export default function App() {
       </main>
       <footer>
         <a className="brand" href="#home">
-          <b>DIKRIOPEDIA</b>
+          <b>DIKRIPEDIA</b>
           <span>Portofolio</span>
         </a>
         <p>Sukabumi, Indonesia. Website, otomasi, dan eksperimen yang dipamerkan apa adanya.</p>
