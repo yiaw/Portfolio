@@ -457,7 +457,7 @@ export default function App() {
       // Sesudah mantra aktif, slide berikutnya masuk.
       slides.forEach((slide, i) => {
         if (i === 0) return;
-        const at = 8.2 + (i - 1) * 1.2;
+        const at = 8.2 + (i - 1) * 2.4;
         hero
           .to(slides[i - 1].querySelector(".intro-word"), {
             scale: 1.18, opacity: 0, ease: "none", duration: 1,
