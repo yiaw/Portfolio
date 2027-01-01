@@ -101,6 +101,31 @@ section[id], .article-section { scroll-margin-top: var(--header-h); }
 .button:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
 .button.primary { background: var(--ink); color: var(--paper); border-color: var(--paper); box-shadow: 5px 5px 0 rgba(10,10,10,0.55); }
 .button.secondary { background: var(--paper); color: var(--ink); }
+/* Hijau WhatsApp, satu-satunya warna di luar palet merah-hitam-kertas,
+   supaya tombol kontak langsung dikenali dan paling menonjol. */
+.button.wa { background: #25d366; color: var(--ink); border-color: var(--ink); font-size: 1.05rem; }
+.nav-wa {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 44px; padding: 8px 14px; margin-left: 8px;
+  background: #25d366; color: var(--ink); text-decoration: none;
+  border: 3px solid var(--paper); font-weight: 900; white-space: nowrap;
+  box-shadow: 4px 4px 0 rgba(244, 239, 230, 0.45);
+}
+.nav-wa:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 rgba(244, 239, 230, 0.45); }
+.wa-big {
+  display: flex; width: 100%; max-width: 520px; justify-content: center;
+  min-height: 64px; padding: 14px 20px; margin: 18px 0 6px;
+  font-size: 1.25rem;
+}
+.wa-big span { font-size: 1rem; font-weight: 800; }
+.more-work {
+  padding: clamp(28px, 5vw, 44px) clamp(18px, 6vw, 72px);
+  margin: 0; color: var(--paper-dim); font-size: 1.05rem;
+}
+.more-work a {
+  color: var(--paper); font-weight: 900;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px;
+}
 .actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .eyebrow {
   font-size: 0.78rem; font-weight: 900; letter-spacing: 0.18em;
@@ -192,14 +217,6 @@ section[id], .article-section { scroll-margin-top: var(--header-h); }
 }
 .hero-panel-b p { max-width: 680px; color: var(--paper-dim); }
 .hero-panel-b p a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
-.proof-strip {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0; margin: 22px 0 0; border: 3px solid var(--paper); max-width: 760px;
-}
-.proof-strip > div { padding: 12px 14px; }
-.proof-strip > div + div { border-left: 3px solid var(--paper); }
-.proof-strip dt { font-size: 2rem; font-weight: 950; line-height: 1; color: var(--yellow); }
-.proof-strip dd { margin: 4px 0 0; font-size: 0.85rem; color: var(--paper-dim); }
 .scanlines {
   position: absolute; inset: 0; z-index: 4; pointer-events: none;
   background: repeating-linear-gradient(to bottom, rgba(0,0,0,0.16) 0 1px, transparent 1px 4px);
@@ -517,15 +534,13 @@ footer .brand { margin-right: 0; }
   .nav-shell nav a { font-size: 1.1rem; padding: 12px; }
   .hero-copy { padding-top: calc(var(--header-h) + 30px); }
   .hero-lead { font-size: 0.98rem; }
-  .proof-strip dt { font-size: 1.5rem; }
-  .proof-strip dd { font-size: 0.72rem; }
-  .proof-strip > div { padding: 9px 10px; }
   .hero-panel-b img { height: 24svh; min-height: 170px; }
   .hero-panel-b h2 { font-size: 1.75rem; }
   .hero-label { display: none; }
   .brand span { display: none; }
   .brand b { font-size: 1rem; }
   .nav-shell { gap: 6px; padding: 0 10px; }
+  .nav-wa { margin-left: 0; padding: 7px 10px; font-size: 0.9rem; border-width: 2px; box-shadow: 3px 3px 0 rgba(244, 239, 230, 0.45); }
   .menu-button { padding: 8px 10px; }
   .hero-lead { font-size: 0.92rem; padding: 10px 12px; }
   .field-row { grid-template-columns: 1fr; }
@@ -560,10 +575,6 @@ footer .brand { margin-right: 0; }
   margin: 0; font-family: var(--mono); font-weight: 900; font-size: 1rem;
   border: 3px solid currentColor; padding: 4px 10px;
 }
-.intro-4 .proof-strip { border-color: #fff; margin-top: 28px; }
-.intro-4 .proof-strip dt { color: #fff; }
-.intro-4 .proof-strip dd { color: #ffd9d4; }
-.intro-4 .proof-strip > div + div { border-left-color: #fff; }
 .intro-4 .focus-row { margin-bottom: 20px; }
 @media (max-width: 720px) {
   .intro-slide { padding-bottom: 84px; }
@@ -629,16 +640,6 @@ footer .brand { margin-right: 0; }
 .intro-2 .magic-wrap, .intro-3 .magic-wrap { display: none; }
 .intro-2 .intro-word, .intro-3 .intro-word { position: relative; z-index: 2; }
 .intro-3 .intro-word { position: absolute; right: 6vw; bottom: 8svh; width: auto; text-align: right; }
-
-.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 28px 0 56px; }
-.projects-section .service-grid { padding: 0 clamp(18px, 6vw, 72px); }
-.projects-section .section-heading.karya-lain { padding-top: clamp(40px, 7vw, 72px); }
-.service-card { border: 2px solid #f2f2f2; padding: 22px; background: #0a0a0a; display: flex; flex-direction: column; gap: 10px; }
-.service-card > p:last-child { margin-top: auto; padding-top: 6px; }
-.service-card h3 { margin: 0; font-size: 1.25rem; line-height: 1.25; }
-.service-card p { margin: 0; line-height: 1.6; color: #d8d8d8; }
-.service-card a { color: var(--red-bright); display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
-.card-link { background: none; border: none; padding: 0 2px; min-height: 44px; display: inline-flex; align-items: center; font: inherit; color: var(--red-bright); text-decoration: underline; cursor: pointer; }
 
 .assistant-prompts { display: flex; flex-wrap: wrap; gap: 8px; }
 .assistant-footer { opacity: .7; font-size: .8rem; }

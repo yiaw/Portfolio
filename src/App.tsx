@@ -9,6 +9,7 @@ import {
   ExternalLink,
   FolderGit2,
   Menu,
+  MessageCircle,
   Send,
   X,
 } from "lucide-react";
@@ -26,14 +27,14 @@ gsap.registerPlugin(ScrollTrigger);
 
 const nav = [
   ["home", "Beranda"],
-  ["projects", "Proyek"],
+  ["projects", "Karya"],
   ["artikel", "Tentang"],
   ["capabilities", "Kemampuan"],
-  ["eksperimen", "Eksperimen"],
   ["contact", "Kontak"],
 ] as const;
 const publicProjects = projects.filter((project) => !project.placeholder);
-const featuredOrder = ["bara", "setorg-muse", "duan", "hiji", "setorg", "kedatangan", "demo-chatbot-toko"];
+// Tiga karya utama saja di halaman ini, sisanya di GitHub.
+const featuredOrder = ["bara", "mugen", "kedatangan"];
 const featuredProjects = publicProjects
   .filter((p) => p.featured)
   .sort((a, b) => featuredOrder.indexOf(a.id) - featuredOrder.indexOf(b.id));
@@ -560,6 +561,16 @@ export default function App() {
             </a>
           ))}
         </nav>
+        <a
+          className="nav-wa"
+          href={profile.whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Chat WhatsApp ke ${profile.whatsapp}`}
+        >
+          <MessageCircle size={18} aria-hidden="true" />
+          <span>WhatsApp</span>
+        </a>
         <button
           className="menu-button"
           onClick={() => setMenu((v) => !v)}
@@ -597,22 +608,21 @@ export default function App() {
               <div className="intro-word">
                 <p className="availability">{profile.availability}</p>
                 <h2>Dikriana.</h2>
-                <p className="intro-sub">Mahasiswa Teknik Informatika semester 7 di Sukabumi. Saya membangun website, otomasi, dan eksperimen aneh yang serius dikerjakan, lalu memamerkannya di sini apa adanya.</p>
-                <p className="focus-row">{profile.focus.join(" \u00b7 ")}</p>
+                <p className="intro-sub">Saya membangun software yang bisa dibuka dan dicoba langsung, bukan cuma diceritakan. Di bawah ini tiga karya utama saya.</p>
                 <div className="actions" inert={!introDone}>
-                  <button className="button primary" onClick={() => scrollToId("projects")}>
+                  <a
+                    className="button wa"
+                    href={profile.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MessageCircle size={18} aria-hidden="true" /> Chat WhatsApp
+                  </a>
+                  <button className="button secondary" onClick={() => scrollToId("projects")}>
                     Lihat karya <ArrowRight size={17} aria-hidden="true" />
-                  </button>
-                  <button className="button secondary" onClick={() => scrollToId("contact")}>
-                    Hubungi saya
                   </button>
                   <LinkButton href={profile.cvUrl} label="Unduh CV" icon={<Download size={16} aria-hidden="true" />} />
                 </div>
-                <dl className="proof-strip">
-                  <div><dt>{publicProjects.length}</dt><dd>karya tercatat di halaman ini</dd></div>
-                  <div><dt>4</dt><dd>situs live bisa dibuka</dd></div>
-                  <div><dt>8</dt><dd>alat open source gratis</dd></div>
-                </dl>
               </div>
             </div>
             <div className="scanlines" aria-hidden="true" />
@@ -622,11 +632,11 @@ export default function App() {
         <section id="projects" className="projects-section">
           <div className="section-heading">
             <p className="eyebrow">01 / Karya</p>
-            <h2>Bukan daftar klaim. Silakan dibuka dan dicoba.</h2>
+            <h2>Tiga karya utama.</h2>
             <p>
-              Tiap karya satu panel, lengkap dengan cerita di baliknya.
-              Yang demo berlabel contoh dengan jelas, bukan diklaim sebagai
-              klien. Yang live bisa langsung kamu buka.
+              Dipilih yang paling mewakili cara saya bekerja, bukan ditumpuk
+              semuanya. Ketiganya bisa dibuka langsung: repo publik atau
+              situs live.
             </p>
           </div>
           <div className="project-panels">
@@ -634,88 +644,36 @@ export default function App() {
               <ProjectPanel key={p.id} project={p} index={i} onOpen={setSelected} />
             ))}
           </div>
-          <div className="section-heading karya-lain">
-            <p className="eyebrow">Karya lain</p>
-            <h2>Masih banyak lagi.</h2>
-            <p>
-              Eksperimen, proyek kuliah yang dikerjakan serius, dan alat
-              yang lahir dari rasa penasaran. Klik buat cerita lengkapnya.
-            </p>
-          </div>
-          <div className="service-grid">
-            {publicProjects
-              .filter((p) => !p.featured)
-              .map((p) => (
-                <article key={p.id} className="service-card">
-                  <p className="project-status">
-                    {p.category} · {p.status}
-                  </p>
-                  <h3>{p.name}</h3>
-                  <p>{p.summary}</p>
-                  <p>
-                    <button className="card-link" onClick={() => setSelected(p)}>
-                      Lihat detail
-                    </button>
-                    {p.liveUrl && (
-                      <>
-                        {" · "}
-                        <a href={p.liveUrl} target="_blank" rel="noreferrer">Situs live</a>
-                      </>
-                    )}
-                    {!p.liveUrl && p.repositoryUrl && (
-                      <>
-                        {" · "}
-                        <a href={p.repositoryUrl} target="_blank" rel="noreferrer">Repo GitHub</a>
-                      </>
-                    )}
-                  </p>
-                </article>
-              ))}
-          </div>
+          <p className="more-work">
+            Karya dan eksperimen lain tidak ditumpuk di sini. Semuanya ada di{" "}
+            <a href={socials.github} target="_blank" rel="noopener noreferrer">
+              GitHub yiaw
+            </a>
+            .
+          </p>
         </section>
 
         <ArticleSection />
         <CapabilityExplorer />
 
-        <section id="eksperimen" className="section">
-          <div className="section-heading">
-            <p className="eyebrow">04 / Eksperimen</p>
-            <h2>Alat kecil yang kubuat dan kubagikan gratis.</h2>
-            <p>
-              Bukan produk besar, cuma alat yang lahir dari rasa penasaran
-              dan kebutuhan nyata usaha kecil. Semuanya bisa dibuka dan
-              dicoba sekarang, tanpa daftar, tanpa bayar.
-            </p>
-          </div>
-          <div className="service-grid">
-            {[
-              ["Chatbot FAQ UMKM", "Chatbot tanya-jawab katalog, harga, dan jam buka untuk toko kecil. Katalognya bisa diganti sendiri dalam lima menit.", "https://yiaw.github.io/chatbot-faq-umkm/"],
-              ["Template landing page UMKM", "Kerangka satu halaman untuk usaha lokal: katalog singkat, jam buka, lokasi, dan tombol WhatsApp.", "https://yiaw.github.io/landing-umkm-template/"],
-              ["Kalkulator harga jasa", "Hitung harga jasa dari waktu, biaya, dan margin, biar tidak asal tembak angka ke pelanggan.", "https://yiaw.github.io/kalkulator-harga-jasa/"],
-              ["Workflow n8n UMKM", "Alur otomasi n8n untuk pencatatan order toko, siap diimpor dan disesuaikan tanpa kredensial bawaan.", "https://github.com/yiaw/n8n-workflow-umkm"],
-              ["Agent Receipt", "Tanda terima kerja agen AI yang bisa diverifikasi: hash tugas, bukti hasil, dan rantai hash. Python tanpa dependensi.", "https://github.com/yiaw/agent-receipt"],
-              ["Agent Skill Sync", "Sinkronisasi file skill agen AI dari repo GitHub dengan verifikasi hash dan mode cek pembaruan.", "https://github.com/yiaw/agent-skill-sync"],
-              ["DM Promo Scorer", "Skor risiko spam pesan promosi 0 sampai 100 beserta saran perbaikannya, Python tanpa dependensi.", "https://github.com/yiaw/dm-promo-scorer"],
-              ["Katalog Chatbot CSV ke JSON", "Ubah CSV produk toko jadi JSON katalog chatbot, lengkap dengan laporan baris yang ditolak.", "https://github.com/yiaw/katalog-chatbot-csv-json"],
-            ].map(([title, desc, href]) => (
-              <article key={title} className="service-card">
-                <h3>{title}</h3>
-                <p>{desc}</p>
-                <p><a href={href} target="_blank" rel="noreferrer">Buka dan coba sendiri</a></p>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section id="contact" className="section contact">
           <div>
-            <p className="eyebrow">05 / Kontak</p>
-            <h2>Mau ngobrol soal karya di halaman ini?</h2>
+            <p className="eyebrow">04 / Kontak</p>
+            <h2>Ngobrol langsung lewat WhatsApp.</h2>
             <p className="lead">
-              Tanya cara kerja Kedatangan, SundaLang, atau eksperimen lain
-              di halaman ini, atau ceritakan idemu sendiri. Balasan datang
-              dari saya sendiri, bukan bot.
+              Paling cepat lewat WhatsApp, dibaca dan dibalas saya sendiri.
+              Email dan formulir tetap ada kalau kamu lebih nyaman di sana.
             </p>
+            <a
+              className="button wa wa-big"
+              href={profile.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle size={22} aria-hidden="true" />
+              Chat WhatsApp
+              <span>{profile.whatsapp}</span>
+            </a>
             <button className="copy-email" onClick={copyEmail}>
               {copied ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}
               {copied ? "Tersalin" : profile.email}
@@ -723,7 +681,6 @@ export default function App() {
             <div className="social-row">
               <LinkButton href={socials.github} label="GitHub" />
               <LinkButton href={socials.linkedin} label="LinkedIn" />
-              <LinkButton href={`mailto:${profile.email}`} label="Email" />
             </div>
           </div>
           <form onSubmit={submit}>
@@ -807,7 +764,7 @@ export default function App() {
           <b>DIKRIPEDIA</b>
           <span>Portofolio</span>
         </a>
-        <p>Sukabumi, Indonesia. Website, otomasi, dan eksperimen yang dipamerkan apa adanya.</p>
+        <p>Bukti, bukan klaim.</p>
         <span>© {new Date().getFullYear()} Dikriana</span>
       </footer>
       <CrawlerCanvas />

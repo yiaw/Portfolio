@@ -6,6 +6,11 @@ describe("project data", () => {
     expect(new Set(projects.map((p) => p.id)).size).toBe(projects.length);
     expect(new Set(projects.map((p) => p.slug)).size).toBe(projects.length);
   });
+  it("features exactly three main projects on the page", () => {
+    expect(projects.filter((p) => p.featured).map((p) => p.id).sort()).toEqual(
+      ["bara", "kedatangan", "mugen"],
+    );
+  });
   it("only lists real projects, live ones with a verifiable link", () => {
     expect(projects.length).toBeGreaterThan(0);
     expect(

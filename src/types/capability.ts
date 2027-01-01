@@ -2,7 +2,8 @@ export type CapabilityCategory =
   | "Pengembangan web"
   | "Otomasi dan konten"
   | "Infrastruktur"
-  | "IT Support";
+  | "IT Support"
+  | "Aplikasi dan alat pengembang";
 export type CapabilityLevel = "Pengalaman proyek" | "Pengalaman praktis";
 export interface Capability {
   id: string;

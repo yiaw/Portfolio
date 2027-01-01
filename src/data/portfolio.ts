@@ -1,13 +1,15 @@
 export const profile = {
   name: "Dikriana",
   summary:
-    "Mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi. Saya suka membangun sesuatu sampai bisa dibuka dan dicoba orang lain: undangan digital yang sudah live, demo website dan chatbot untuk usaha lokal, sampai bahasa pemrograman berbahasa Sunda. Halaman ini tempat karya dan eksperimen itu dipamerkan apa adanya.",
-  location: "Sukabumi, Indonesia",
+    "Saya membangun software yang bisa dibuka dan dicoba langsung: browser desktop Rust, pusat kendali agen AI open source, dan produk web yang sudah live.",
+  location: "Indonesia",
   email: "dikriana789@gmail.com",
-  campus: "Universitas Muhammadiyah Sukabumi",
+  whatsapp: "0858-6336-7362",
+  whatsappUrl:
+    "https://wa.me/6285863367362?text=Halo%20Dikriana%2C%20saya%20lihat%20portofolio%20kamu%20dan%20mau%20ngobrol%20soal%20karya%20kamu.",
   cvUrl: "cv/dikriana-cv.pdf",
-  availability: "Karya dan eksperimen, bisa dibuka langsung",
-  focus: ["Website", "Otomasi", "Eksperimen"],
+  availability: "Terbuka untuk magang remote",
+  focus: ["Rust", "Web", "Otomasi AI"],
 };
 export const socials = {
   github: "https://github.com/yiaw",
@@ -17,5 +19,5 @@ export const site = {
   url: "https://dikri.pages.dev/",
   title: "Dikriana, Portofolio Pribadi",
   description:
-    "Karya dan eksperimen Dikriana: browser Hampa dan alat open source yang sudah dirilis, Kedatangan yang masih dalam pengembangan, demo website dan chatbot usaha lokal Sukabumi, SundaLang, dan alat open source yang bisa dicoba langsung.",
+    "Tiga karya utama Dikriana yang bisa dibuka langsung: Hampa, browser desktop Rust; Mugen, pusat kendali agen AI open source; dan Kedatangan, undangan digital yang sudah live.",
 };

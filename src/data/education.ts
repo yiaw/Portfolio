@@ -2,11 +2,11 @@ export const education = [
   {
     program: "Teknik Informatika",
     institution: "Universitas Muhammadiyah Sukabumi",
-    period: "Mahasiswa aktif, semester 7",
+    period: "Mahasiswa aktif",
   },
   {
     program: "Teknik Komputer dan Jaringan",
-    institution: "Sekolah menengah kejuruan",
+    institution: "SMKS PGRI 1 Sukabumi",
     period: "Lulus",
   },
 ];

@@ -20,17 +20,17 @@ export function staticAssistantAnswer(question: string, history: string[] = []):
     };
 
   if (/^(halo|hai|hei|hey|hello|hi|pagi|siang|malam|lagi apa|apa kabar)\b/.test(q))
-    return { text: "hey, aku centipede. lagi jaga portofolio ini aja. mau ngobrol apa, karya, eksperimen, pengalaman, atau yang lain?", source: "fallback" };
+    return { text: "hey, aku centipede. lagi jaga portofolio ini aja. mau ngobrol apa, karya, pengalaman, atau cara kontak Dikriana?", source: "fallback" };
   if (/centipede|kelabang|mantra|lingkaran/.test(q))
-    return { text: "Aku Centipede, AI di portofolio ini, dinamai dari kelabang scolopendra yang berjalan di halaman ini. Lingkaran mantra di pembuka digambar mengikuti scroll sampai aktif, lalu kelabangnya muncul. Kelabangnya sendiri dibuat prosedural: 21 pasang kaki, sendi berlimit, dan huruf yang diinjak berubah ASCII.", source: "fallback", relatedSection: "projects" };
+    return { text: "Aku Centipede, AI di portofolio ini, dinamai dari kelabang scolopendra yang berjalan di halaman ini. Lingkaran mantra di pembuka digambar sampai aktif, lalu kelabangnya muncul. Kelabangnya sendiri dibuat prosedural: kaki-kakinya bersendi, dan huruf yang diinjak berubah ASCII.", source: "fallback", relatedSection: "projects" };
   if (/harga|biaya|tarif|berapa|layanan|jasa|order|pesan/.test(q))
-    return { text: "Halaman ini tempat Dikriana memamerkan karya dan eksperimen, bukan etalase jasa. Kalau ada karya yang menarik dan mau didiskusikan, sampaikan lewat bagian Kontak, nanti dibalas langsung.", source: "fallback", relatedSection: "contact" };
+    return { text: "Yang ada harganya di halaman ini Kedatangan, undangan digital harga tetap Rp45.000 semua fitur, situsnya live di kedatangan.my.id. Buat ngobrol atau pesan, paling cepat lewat tombol WhatsApp di bagian Kontak, dibalas Dikriana sendiri.", source: "fallback", relatedSection: "contact" };
   if (/open source|gratis|github|repo/.test(q))
-    return { text: "Ada empat alat open source yang bisa dicoba: chatbot FAQ UMKM, template landing page UMKM, kalkulator harga jasa, dan workflow n8n UMKM. Tautannya di bagian Eksperimen.", source: "fallback", relatedSection: "eksperimen" };
+    return { text: "Dua dari tiga karya utama di halaman ini open source dan repo-nya publik: Hampa, browser desktop Rust, dan Mugen, pusat kendali agen AI. Karya dan eksperimen lain ada di GitHub yiaw.", source: "fallback", relatedSection: "projects" };
   if (/kontak|hubungi|email|whatsapp/.test(q))
-    return { text: "Kontaknya ada di bagian Kontak, ada tombol salin email dan formulir pesan. Balasannya dari Dikriana sendiri, bukan bot.", source: "fallback", relatedSection: "contact" };
+    return { text: "Paling cepat lewat tombol WhatsApp, ada di header halaman ini dan paling besar di bagian Kontak. Email dan formulir juga ada di sana. Balasannya dari Dikriana sendiri, bukan bot.", source: "fallback", relatedSection: "contact" };
   if (/^(lanjut|terus|detail|jelaskan|contoh)/.test(q) && prev)
-    return { text: "Detailnya bisa dibuka langsung di bagian terkait di halaman ini, semua proyeknya live dan bisa diklik. Kalau mau, tanya spesifik: karya, eksperimen, pengalaman, atau kemampuan.", source: "fallback", relatedSection: "projects" };
+    return { text: "Detailnya bisa dibuka langsung di bagian Karya, tiga karya utamanya bisa diklik dan diperiksa. Kalau mau, tanya spesifik: karya, pengalaman, atau kemampuan.", source: "fallback", relatedSection: "projects" };
   if (/it support|diskominfo|magang|experience|pengalaman/.test(q))
     return {
       text: "Dikriana menjalani magang IT Support di Diskominfo Kota Sukabumi pada Maret sampai Mei 2022. Kegiatannya mencakup troubleshooting komputer dan jaringan, instalasi serta konfigurasi software, pengecekan perangkat, dan membantu kebutuhan teknis pengguna.",
@@ -53,7 +53,7 @@ export function staticAssistantAnswer(question: string, history: string[] = []):
     };
   if (/available|availability|tersedia|internship/.test(q))
     return {
-      text: "Fokus Dikriana saat ini kuliah semester 7 sambil terus membangun dan memamerkan karya di halaman ini. Kalau mau ngobrol soal karyanya, lewat bagian Kontak saja.",
+      text: "Dikriana terbuka untuk magang remote sambil terus membangun karya di halaman ini. Kalau mau ngobrol, paling cepat lewat tombol WhatsApp di bagian Kontak.",
       source: "fallback",
       relatedSection: "contact",
     };
@@ -66,7 +66,7 @@ export function staticAssistantAnswer(question: string, history: string[] = []):
     };
   if (/education|pendidikan|campus|kampus|kuliah/.test(q))
     return {
-      text: "Dikriana mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi, dengan latar belakang SMK Teknik Komputer dan Jaringan.",
+      text: "Dikriana mahasiswa Teknik Informatika, dengan latar belakang SMK Teknik Komputer dan Jaringan.",
       source: "fallback",
       relatedSection: "education",
     };
@@ -78,18 +78,18 @@ export function staticAssistantAnswer(question: string, history: string[] = []):
     };
   if (/proyek|project|karya|kedatangan|setorg|berdua|bara|tender|chatbot|demo|sundalang|orkestra/.test(q))
     return {
-      text: "Karyanya banyak: browser Hampa dan alat open source yang sudah dirilis, Kedatangan dan SETORG yang masih dalam pengembangan, orkestra multi-agen AI, Berdua, SundaLang, demo website dan chatbot UMKM, sampai proyek database terdistribusi dan klasifikasi buah. Semuanya tercatat di bagian Karya.",
+      text: "Di halaman ini ditampilkan tiga karya utama: Hampa, browser desktop Rust yang dirilis publik dan dipakai harian. Mugen, pusat kendali agen AI open source. Dan Kedatangan, undangan digital yang situsnya live dan bisa dipesan. Karya lain ada di GitHub yiaw, sengaja tidak ditumpuk di sini.",
       source: "fallback",
       relatedSection: "projects",
     };
   if (/skill|capabilit|kemampuan|strongest|bisa|what can/.test(q))
     return {
-      text: "Bukti terkuat Dikriana adalah pengalaman praktis IT Support, browser Hampa dan alat open source yang sudah dirilis, demo web dan chatbot untuk UMKM, serta otomasi n8n dan video vertikal. Kedatangan masih dalam pengembangan.",
+      text: "Bukti terkuat Dikriana ada di tiga karya utamanya: Hampa untuk Rust desktop, Mugen untuk orkestrasi agen AI, Kedatangan untuk web yang live. Ditambah pengalaman praktis IT Support di Diskominfo Kota Sukabumi.",
       source: "fallback",
       relatedSection: "capabilities",
     };
   return {
-    text: "yang itu aku ga tau, ga mau ngarang. tanya yang lain aja, karya, eksperimen, pengalaman, bebas.",
+    text: "yang itu aku ga tau, ga mau ngarang. tanya yang lain aja, karya, pengalaman, cara kontak, bebas.",
     source: "fallback",
   };
 }

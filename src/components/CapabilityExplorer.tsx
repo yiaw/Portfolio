@@ -1,42 +1,32 @@
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, X } from "lucide-react";
-import { capabilities, capabilityCategories } from "../data/capabilities";
+import { capabilities } from "../data/capabilities";
 import type { Capability } from "../types/capability";
 import { useDialog } from "../hooks/useDialog";
 
+// Empat kemampuan yang nyambung langsung ke tiga karya utama
+// dan pengalaman kerja, bukan daftar teknologi yang panjang.
+const shownIds = ["rust", "react-typescript", "orkestra-agen", "it-support"];
+const shown = shownIds
+  .map((id) => capabilities.find((c) => c.id === id))
+  .filter((c): c is Capability => Boolean(c));
+
 export function CapabilityExplorer() {
-  const [filter, setFilter] =
-    useState<(typeof capabilityCategories)[number]>("Semua");
   const [selected, setSelected] = useState<Capability | null>(null);
-  const visible = capabilities.filter(
-    (c) => filter === "Semua" || c.category === filter,
-  );
   return (
     <section id="capabilities" className="section capability-section">
       <div className="section-heading">
         <div>
           <p className="eyebrow">03 / Kemampuan</p>
-          <h2>Bukti kerja, bukan persentase.</h2>
+          <h2>Kemampuan yang ada buktinya.</h2>
         </div>
         <p>
-          Bukan sekadar daftar teknologi. Setiap kemampuan di bawah terhubung
-          ke proyek atau pengalaman yang bisa diperiksa.
+          Bukan daftar teknologi yang panjang. Setiap kemampuan di bawah
+          terhubung ke karya atau pengalaman yang bisa diperiksa.
         </p>
       </div>
-      <div className="filter-tabs" aria-label="Saring kemampuan">
-        {capabilityCategories.map((c) => (
-          <button
-            key={c}
-            className={filter === c ? "active" : ""}
-            aria-pressed={filter === c}
-            onClick={() => setFilter(c)}
-          >
-            {c}
-          </button>
-        ))}
-      </div>
       <div className="capability-grid">
-        {visible.map((c) => (
+        {shown.map((c) => (
           <button
             className="capability-card"
             key={c.id}

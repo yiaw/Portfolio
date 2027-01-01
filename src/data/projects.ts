@@ -1,17 +1,17 @@
 import type { Project } from "../types/content";
-// Karya nyata, tautan live terverifikasi ulang 24 Desember 2026.
+// Karya nyata, tautan dan klaim diverifikasi ulang 30 Desember 2026.
 export const projects: Project[] = [
   {
     id: "kedatangan",
     slug: "kedatangan-undangan-digital",
     name: "Kedatangan",
     category: "Aplikasi web",
-    status: "Dalam pengembangan",
+    status: "Live, bisa dipesan",
     year: 2026,
     summary:
-      "Undangan digital yang masih dalam tahap pengembangan dan belum jadi: 6 tema, RSVP, ucapan, nama tamu personal, dan Google Maps sedang dibangun dan diuji.",
+      "Undangan digital harga tetap Rp45.000, semua fitur: RSVP, ucapan, nama tamu personal, galeri, musik, dan Google Maps. Situsnya live, silakan dibuka dan dicoba.",
     description:
-      "Produk undangan digital untuk pernikahan, khitanan, dan aqiqah yang masih dalam tahap pengembangan, belum selesai dan belum diluncurkan sebagai produk jadi. Tamu membuka undangan dari satu tautan, melihat countdown, galeri, dan lokasi acara, lalu mengonfirmasi kehadiran lewat RSVP. Nama tamu bisa dipersonalisasi per tautan, dan ada amplop digital untuk titip hadiah.",
+      "Produk undangan digital untuk pernikahan, khitanan, dan aqiqah yang sudah bisa dipesan dengan harga tetap Rp45.000 untuk semua tema. Tamu membuka undangan dari satu tautan, melihat countdown, galeri, dan lokasi acara, lalu mengonfirmasi kehadiran lewat RSVP. Nama tamu bisa dipersonalisasi per tautan, dan ada amplop digital untuk titip hadiah.",
     role: "Pembuat dan pengelola produk",
     stack: ["TypeScript", "Next.js", "Cloudflare"],
     challenges: [
@@ -20,10 +20,10 @@ export const projects: Project[] = [
     ],
     solutions: [
       "Satu mesin undangan dipakai semua tema, tema hanya mengganti tampilan.",
-      "Contoh undangan dipakai buat pengujian selama pengembangan, bukan bukti produk sudah jadi.",
+      "Contoh undangan berlabel contoh dengan jujur, bukan testimoni pelanggan.",
     ],
     highlights: [
-      "6 tema undangan",
+      "Harga tetap Rp45.000, semua fitur",
       "RSVP dan ucapan tamu",
       "Nama tamu personal",
       "Google Maps, galeri, musik, amplop digital",
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     screenshots: [
       {
         src: "projects/kedatangan-tema.jpg",
-        alt: "Enam tema undangan digital Kedatangan",
+        alt: "Sampul tema Gapura Emas Kedatangan: gerbang ukiran emas di atas hijau tua, nama pasangan contoh Dikri dan Wulan",
       },
     ],
     liveUrl: "https://kedatangan.my.id/",
@@ -72,8 +72,8 @@ export const projects: Project[] = [
       },
     ],
     liveUrl: "https://demo-umkm-sukabumi.ikerunt.workers.dev/",
-    repositoryUrl: null,
-    repositoryVisibility: "none",
+    repositoryUrl: "https://github.com/yiaw/landing-umkm-template",
+    repositoryVisibility: "public",
     featured: false,
     placeholder: false,
   },
@@ -110,9 +110,9 @@ export const projects: Project[] = [
       },
     ],
     liveUrl: "https://demo-umkm-sukabumi.ikerunt.workers.dev/chatbot-toko/",
-    repositoryUrl: null,
-    repositoryVisibility: "none",
-    featured: true,
+    repositoryUrl: "https://github.com/yiaw/chatbot-faq-umkm",
+    repositoryVisibility: "public",
+    featured: false,
     placeholder: false,
   },
   {
@@ -174,12 +174,12 @@ export const projects: Project[] = [
       "Penyaringan relevansi per perusahaan dan ringkasan yang terstruktur.",
       "Pemantauan tenggat dan status peluang dari satu panel.",
     ],
-    highlights: ["Situs setorg.app sudah tampil", "Layanan masih persiapan pilot", "Intelijen tender pemerintah", "Audit visibilitas AI"],
+    highlights: ["Domain setorg.app untuk B2B", "Audit visibilitas AI uji coba 7 hari", "Pemantauan tender persiapan pilot", "Belum ada pelanggan membayar"],
     screenshots: [],
     liveUrl: "https://setorg.app",
     repositoryUrl: null,
     repositoryVisibility: "private",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     summary:
       "Aplikasi chat dan video call pribadi dua orang, web dan Android, dirancang buat panggilan berjam-jam sambil tetap bisa mengetik.",
     description:
-      "Aplikasi komunikasi pribadi yang saya bangun sendiri: chat realtime, foto, voice note, stiker, reaksi, dan video call WebRTC yang tetap bisa dipakai sambil mengetik. Web dan aplikasi Android-nya sinkron memakai enkripsi yang sama, ada jalur cadangan saat jaringan ketat, dan mode grup bertiga dengan penengah AI yang netral. Dibangun karena kebutuhan nyata, bukan buat pamer fitur.",
+      "Aplikasi komunikasi pribadi yang saya bangun sendiri: chat realtime, foto, voice note, stiker, reaksi, dan video call WebRTC yang tetap bisa dipakai sambil mengetik. Web dan aplikasi Android-nya dirancang sinkron memakai enkripsi yang sama, ada jalur cadangan saat jaringan ketat, dan mode grup bertiga dengan penengah AI yang netral. Bukti pemakaian di HP asli masih diverifikasi. Dibangun karena kebutuhan nyata, bukan buat pamer fitur.",
     role: "Pembuat",
     stack: ["TypeScript", "Kotlin", "WebRTC", "Cloudflare Workers"],
     challenges: [
@@ -231,9 +231,9 @@ export const projects: Project[] = [
     ],
     solutions: [
       "Media WebRTC langsung antar perangkat, relay hanya cadangan jaringan ketat.",
-      "Web dan Android berbagi protokol dan enkripsi yang sama persis.",
+      "Web dan Android dirancang berbagi protokol dan enkripsi yang sama.",
     ],
-    highlights: ["Chat dan video call dalam satu aplikasi", "Web dan Android sinkron", "Enkripsi ujung ke ujung", "Jalur cadangan jaringan ketat"],
+    highlights: ["Chat dan video call dalam satu aplikasi", "Web dan Android satu protokol", "Enkripsi di perangkat", "Jalur cadangan jaringan ketat"],
     screenshots: [],
     liveUrl: null,
     repositoryUrl: null,
@@ -251,7 +251,7 @@ export const projects: Project[] = [
     summary:
       "Kolektor dan pengolah data tender pemerintah dari banyak LPSE, diubah jadi laporan pasar dan skor kecocokan untuk perusahaan.",
     description:
-      "Data tender pemerintah tersebar di ratusan situs LPSE dan sulit dibaca. Platform ini mengumpulkan tender dari belasan LPSE, membersihkan dan menggabungkannya, lalu menyusun laporan pasar: berapa tender aktif, nilai totalnya, dan tender mana yang cocok untuk bidang perusahaan tertentu. Gelombang pertama memetakan tender teknologi informasi dengan cakupan yang ditulis jujur, termasuk yang belum terjangkau.",
+      "Data tender pemerintah tersebar di ratusan situs LPSE dan sulit dibaca. Platform ini mengumpulkan tender dari 26 LPSE, membersihkan dan menggabungkannya, lalu menyusun laporan pasar: berapa tender aktif, nilai totalnya, dan tender mana yang cocok untuk bidang perusahaan tertentu. Gelombang pertama memetakan tender teknologi informasi dengan cakupan yang ditulis jujur, termasuk yang belum terjangkau.",
     role: "Pembuat",
     stack: ["Python", "TypeScript"],
     challenges: [
@@ -262,7 +262,7 @@ export const projects: Project[] = [
       "Kolektor per sumber dengan dedupe dan pencatatan tanggal cek.",
       "Laporan selalu menyebut cakupan dan batas datanya terang-terangan.",
     ],
-    highlights: ["Belasan LPSE terpetakan", "Laporan pasar tender", "Skor kecocokan perusahaan", "Cakupan data ditulis jujur"],
+    highlights: ["26 LPSE terpetakan", "Laporan pasar tender", "Skor kecocokan perusahaan", "Cakupan data ditulis jujur"],
     screenshots: [],
     liveUrl: null,
     repositoryUrl: null,
@@ -275,18 +275,23 @@ export const projects: Project[] = [
     slug: "bara-browser-ringan-rust",
     name: "Hampa",
     category: "Aplikasi desktop",
-    status: "Eksperimen",
+    status: "Dirilis publik",
     year: 2026,
     summary:
-      "Browser desktop ringan buatan sendiri dengan Rust dan WebView2, dirancang hemat RAM untuk laptop 8 GB.",
+      "Browser desktop ringan buatan sendiri dengan Rust dan WebView2, dirancang hemat RAM untuk laptop lama. Dipakai harian dan dirilis publik di GitHub.",
     description:
-      "Browser modern makin berat untuk laptop lama. Hampa adalah percobaan membuat browser sendiri yang ringan: shell Rust, tab tidak aktif ditidurkan, batas memori yang dijaga, meter RAM yang jujur, belasan tema, dan halaman awal gunung berapi yang lavanya mengikuti pemakaian memori. Sudah jalan di laptop saya sendiri dan terus dipoles.",
+      "Browser modern makin berat untuk laptop lama. Hampa adalah browser buatan sendiri yang ringan: shell Rust, tab tidak aktif ditidurkan, batas memori yang dijaga, meter RAM yang jujur, dan halaman awal yang lavanya mengikuti pemakaian memori. Sudah jalan di laptop saya sendiri, dipakai harian, dan terus dipoles.",
     role: "Pembuat",
     stack: ["Rust", "WebView2", "Windows"],
     challenges: ["Harus terasa seperti browser sungguhan, bukan mainan, tapi tetap ringan."],
     solutions: ["Tab tidur otomatis, batas memori, dan meter pemakaian yang transparan."],
-    highlights: ["Shell Rust di bawah 1 MB", "Tab tidur hemat RAM", "12 tema", "Sudah jalan di laptop sendiri", "Rilis v0.19.3 publik di GitHub"],
-    screenshots: [],
+    highlights: ["Shell Rust ringan", "Tab tidur hemat RAM", "Meter memori transparan", "Dipakai harian di laptop sendiri", "Rilis publik di GitHub"],
+    screenshots: [
+      {
+        src: "projects/hampa.jpg",
+        alt: "Screenshot asli browser Hampa: beranda tab baru dengan meter RAM 2 MB, satu tab terbuka, dan pintasan situs",
+      },
+    ],
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/hampa",
     repositoryVisibility: "public",
@@ -355,7 +360,12 @@ export const projects: Project[] = [
     challenges: ["Skor harus bisa dijelaskan, bukan angka hitam yang tidak bisa dipertanyakan."],
     solutions: ["Tiap poin risiko ditulis alasannya dan bisa ditelusuri ke datanya."],
     highlights: ["Skor risiko bisa dijelaskan", "Read-only, tanpa trading", "Repo publik"],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "projects/poolscout.jpg",
+        alt: "Screenshot asli antarmuka PoolScout: skor risiko pool Solana beserta alasan tiap poinnya",
+      },
+    ],
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/poolscout",
     repositoryVisibility: "public",
@@ -370,14 +380,14 @@ export const projects: Project[] = [
     status: "Eksperimen",
     year: 2026,
     summary:
-      "Model CNN yang mengklasifikasikan buah dari foto, dilatih dari 1.857 gambar dan dibungkus aplikasi web interaktif.",
+      "Model CNN yang mengklasifikasikan buah dari foto, dilatih dari 1.857 gambar, dengan antarmuka web Shiny yang unggahnya belum terverifikasi publik.",
     description:
       "Tugas Computer Vision yang dikerjakan sampai jadi aplikasi: dataset 1.857 gambar buah, pelatihan CNN dengan beberapa komposisi data yang dibandingkan hasilnya, lalu antarmuka web Shiny supaya orang bisa mengunggah foto dan melihat prediksinya langsung.",
     role: "Pembuat",
     stack: ["R", "CNN", "Shiny"],
     challenges: ["Dataset kecil harus tetap menghasilkan model yang tidak asal tebak."],
     solutions: ["Beberapa komposisi data dilatih dan dibandingkan sebelum memilih yang terbaik."],
-    highlights: ["1.857 gambar latih", "Perbandingan komposisi data", "Aplikasi web interaktif"],
+    highlights: ["1.857 gambar latih", "Perbandingan komposisi data", "Antarmuka web Shiny"],
     screenshots: [],
     liveUrl: null,
     repositoryUrl: null,
@@ -438,18 +448,23 @@ export const projects: Project[] = [
     category: "Aplikasi web",
     status: "Eksperimen",
     year: 2026,
-    summary: "Chat ringan buat dua orang, alternatif WhatsApp tanpa akun dan tanpa nomor telepon, terenkripsi ujung ke ujung.",
-    description: "Duan adalah versi bersih chat berdua buat dipublikasikan: tanpa akun, tanpa nomor telepon, tanpa AI, enkripsi ujung ke ujung, kunci PIN lokal, dan bisa di-host sendiri di Cloudflare. Dibuat karena aplikasi chat umum makin berat buat kebutuhan sederhana dua orang.",
+    summary: "Chat ringan buat dua orang, alternatif WhatsApp tanpa akun dan tanpa nomor telepon, pesan terenkripsi di perangkat dengan kunci bersama ruangan.",
+    description: "Duan adalah versi bersih chat berdua buat dipublikasikan: tanpa akun, tanpa nomor telepon, tanpa AI, pesan terenkripsi di perangkat dengan kunci bersama ruangan, kunci PIN lokal, dan bisa di-host sendiri di Cloudflare. Batasannya ditulis jujur: belum ada rotasi kunci dan belum diaudit keamanan independen. Dibuat karena aplikasi chat umum makin berat buat kebutuhan sederhana dua orang.",
     role: "Pembuat",
     stack: ["TypeScript", "Cloudflare", "Enkripsi"],
     challenges: ["Harus tetap ringan dan gampang dipakai walau terenkripsi."],
     solutions: ["Kunci PIN lokal dan arsitektur sesederhana mungkin."],
-    highlights: ["Tanpa akun", "Tanpa nomor telepon", "Enkripsi ujung ke ujung", "Publik di GitHub"],
-    screenshots: [],
+    highlights: ["Tanpa akun", "Tanpa nomor telepon", "Terenkripsi kunci bersama", "Publik di GitHub"],
+    screenshots: [
+      {
+        src: "projects/duan.jpg",
+        alt: "Screenshot asli Duan dijalankan lokal: ruangan chat kosong dua orang dengan panel penjelasan dan kolom tulis pesan",
+      },
+    ],
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/duan",
     repositoryVisibility: "public",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -465,12 +480,17 @@ export const projects: Project[] = [
     stack: ["Rust", "Git", "CLI"],
     challenges: ["Riwayat dua repo tidak boleh ada yang hilang atau tertimpa."],
     solutions: ["Penggabungan menjaga kedua riwayat tetap bisa ditelusuri."],
-    highlights: ["CLI Rust", "Riwayat commit utuh", "v0.55.2", "Publik di GitHub"],
-    screenshots: [],
+    highlights: ["CLI Rust", "Riwayat commit utuh", "Rilis v0.58.0", "Publik di GitHub"],
+    screenshots: [
+      {
+        src: "projects/hiji.jpg",
+        alt: "Terminal asli Hiji menggabungkan repo toko-api dan toko-web: dua riwayat commit utuh di bawah satu commit gabungan",
+      },
+    ],
     liveUrl: null,
     repositoryUrl: "https://github.com/yiaw/hiji",
     repositoryVisibility: "public",
-    featured: true,
+    featured: false,
     placeholder: false,
   },
   {
@@ -495,22 +515,27 @@ export const projects: Project[] = [
     placeholder: false,
   },
   {
-    id: "setorg-muse",
-    slug: "setorg-muse",
-    name: "SETORG Muse",
+    id: "mugen",
+    slug: "mugen",
+    name: "Mugen",
     category: "Open source",
-    status: "Eksperimen",
+    status: "Open source, terus dikembangkan",
     year: 2026,
     summary: "Pusat kendali open source buat mengoordinasikan banyak agen AI dari satu layar, demo offline dan adapter backend sendiri.",
-    description: "SETORG Muse adalah versi publik pusat kendali agen AI: nama agen manusia yang bisa diatur, profil, chat gaya WhatsApp, log rute, demo offline, dan adapter buat backend sendiri. Tanpa akun, sesi, atau pendaftaran otomatis di dalamnya.",
+    description: "Mugen adalah versi publik pusat kendali agen AI: nama agen manusia yang bisa diatur, profil, chat gaya WhatsApp, log rute, demo offline, dan adapter buat backend sendiri. Tanpa akun, sesi, atau pendaftaran otomatis di dalamnya.",
     role: "Pembuat",
     stack: ["TypeScript", "Open source", "MIT"],
     challenges: ["Harus berguna buat orang lain tanpa membocorkan sistem pribadi."],
     solutions: ["Demo offline dan adapter backend sendiri, tanpa kredensial apa pun."],
     highlights: ["Open source MIT", "Demo offline", "Chat gaya WhatsApp", "Publik di GitHub"],
-    screenshots: [],
+    screenshots: [
+      {
+        src: "projects/setorg-muse.jpg",
+        alt: "Screenshot asli Mugen mode demo: daftar enam agen contoh dan chat tugas ke koordinator, data contoh lokal bukan akun sungguhan",
+      },
+    ],
     liveUrl: null,
-    repositoryUrl: "https://github.com/yiaw/setorg-muse",
+    repositoryUrl: "https://github.com/yiaw/mugen",
     repositoryVisibility: "public",
     featured: true,
     placeholder: false,

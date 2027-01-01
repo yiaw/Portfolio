@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import { profile, socials } from "../data/portfolio";
-import { projects } from "../data/projects";
 import { experience } from "../data/experience";
 import { education } from "../data/education";
 import { certifications } from "../data/certifications";
@@ -14,18 +13,15 @@ const tabs: { id: TabId; label: string }[] = [
   { id: "pendidikan", label: "Pendidikan" },
 ];
 
-/** Teks dipecah per kata untuk crawler, salinan utuh untuk screen reader. */
+/** Teks dipecah per kata untuk crawler, satu salinan saja di DOM. */
 function SplitWords({ text }: { text: string }) {
   return (
     <>
-      <span className="visually-hidden">{text}</span>
-      <span aria-hidden="true">
-        {splitWords(text).map((word, i) => (
-          <span key={i}>
-            <span data-word>{word}</span>{" "}
-          </span>
-        ))}
-      </span>
+      {splitWords(text).map((word, i) => (
+        <span key={i}>
+          <span data-word>{word}</span>{" "}
+        </span>
+      ))}
     </>
   );
 }
@@ -47,7 +43,7 @@ export function ArticleSection() {
     <section id="artikel" className="article-section" aria-labelledby="article-title">
       <div className="article-chrome">
         <p className="article-wordmark">
-          DIKRI<span>OPEDIA</span>
+          DIKRI<span>PEDIA</span>
         </p>
         <p className="article-chrome-links">
           <a href={socials.github} target="_blank" rel="noopener noreferrer">
@@ -60,9 +56,9 @@ export function ArticleSection() {
         </p>
       </div>
 
+      <p className="eyebrow">02 / Tentang</p>
       <div className="article-head">
         <h2 id="article-title">Dikriana</h2>
-        <p className="article-count">{projects.length} karya tercatat</p>
       </div>
 
       <div className="article-tabs" role="tablist" aria-label="Isi artikel">
@@ -108,38 +104,17 @@ export function ArticleSection() {
           hidden={tab !== "artikel"}
         >
           <p className="article-lead">
-            <SplitWords text="Halo, saya Dikriana, mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi. Akar saya di Teknik Komputer dan Jaringan, sempat magang IT Support di Diskominfo Kota Sukabumi, dan dari situ saya belajar satu hal: masalah apa pun bisa diurai kalau sabar menelusuri penyebabnya." />
+            <SplitWords text="Halo, saya Dikriana. Akar saya di Teknik Komputer dan Jaringan, dan dari situ saya belajar satu hal: masalah apa pun bisa diurai kalau sabar menelusuri penyebabnya." />
           </p>
           <p>
-            <SplitWords text="Kebiasaan itu kebawa ke semua yang saya bangun, dan jumlahnya ternyata sudah lumayan banyak. Hampa dan alat open source yang sudah dirilis, Kedatangan dan SETORG yang masih dalam pengembangan. Sistem orkestra yang mengoordinasikan puluhan agen AI. Berdua, aplikasi chat dan video call yang saya buat sendiri. Platform data tender, browser desktop Rust, bahasa pemrograman berbahasa Sunda, sampai demo website usaha lokal yang saya buat duluan supaya pemiliknya bisa melihat hasil, bukan cuma membayangkan." />
+            <SplitWords text="Kebiasaan itu kebawa ke semua yang saya bangun. Di halaman ini saya tampilkan tiga yang paling mewakili: Hampa, browser desktop Rust yang saya pakai harian dan rilis publik. Mugen, pusat kendali agen AI open source. Dan Kedatangan, undangan digital yang situsnya sudah live dan bisa dipesan. Karya dan eksperimen lain ada di GitHub, sengaja tidak ditumpuk di sini supaya fokusnya tidak buyar." />
           </p>
           <p>
-            <SplitWords text="Prinsip saya sederhana: bukti, bukan klaim. Demo diberi label contoh yang jujur, bukan diklaim sebagai klien. Angka di halaman ini nyata dan bisa diperiksa. Kalau sesuatu belum selesai, saya tulis belum selesai. Karya yang dipamerkan di sini memang belum besar, tapi semuanya sungguhan dan bisa kamu buka sendiri." />
+            <SplitWords text="Prinsip saya sederhana: bukti, bukan klaim. Di halaman ini tidak ada angka pengguna, jumlah pertanyaan yang dijawab chatbot, atau testimoni klien, karena memang belum ada kliennya. Yang ditampilkan cuma karya yang bisa kamu buka dan periksa sendiri. Kalau sesuatu belum selesai, saya tulis belum selesai." />
           </p>
           <p>
-            <SplitWords text="Oh iya, kelabang yang merayap di halaman ini bukan hiasan tempelan. Ia digambar prosedural, 21 pasang kaki dengan sendi berlimit, muncul sesudah mantra di pembuka aktif, dan huruf yang ia injak berubah jadi ASCII. Itu eksperimen favorit saya di halaman ini, jadi jangan kaget kalau ia mengejar kursor atau sentuhanmu." />
+            <SplitWords text="Oh iya, kelabang yang merayap di halaman ini bukan hiasan tempelan. Ia digambar prosedural, kaki-kakinya bersendi, muncul sesudah mantra di pembuka aktif, dan huruf yang ia injak berubah jadi ASCII. Itu eksperimen favorit saya di halaman ini, jadi jangan kaget kalau ia mengejar kursor atau sentuhanmu." />
           </p>
-          <aside className="article-infobox" aria-label="Ringkas">
-            <h3>Ringkas</h3>
-            <dl>
-              <div>
-                <dt>Domisili</dt>
-                <dd>{profile.location}</dd>
-              </div>
-              <div>
-                <dt>Kampus</dt>
-                <dd>{profile.campus}</dd>
-              </div>
-              <div>
-                <dt>Fokus</dt>
-                <dd>{profile.focus.join(", ")}</dd>
-              </div>
-              <div>
-                <dt>Isi halaman</dt>
-                <dd>{profile.availability}</dd>
-              </div>
-            </dl>
-          </aside>
         </div>
 
         <div
@@ -188,9 +163,6 @@ export function ArticleSection() {
               </p>
             </article>
           ))}
-          <p>
-            <SplitWords text="Sertifikasi KKNI Level II Teknik Komputer dan Jaringan dari BNSP diterbitkan pada 2023 dan berlaku sampai 2026. Akar teknisnya di jaringan dan perangkat keras, lalu berkembang ke pengembangan web dan otomasi." />
-          </p>
         </div>
 
         <div className="further-reading">
@@ -203,24 +175,6 @@ export function ArticleSection() {
             </li>
             <li>
               <a href={profile.cvUrl}>CV Dikriana, PDF satu halaman</a>
-            </li>
-            {projects
-              .filter((p) => p.liveUrl)
-              .map((p) => (
-                <li key={p.id}>
-                  <a href={p.liveUrl!} target="_blank" rel="noopener noreferrer">
-                    {p.name}, situs live
-                  </a>
-                </li>
-              ))}
-            <li>
-              <a
-                href="https://github.com/yiaw/SundaLang"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                SundaLang, repo publik
-              </a>
             </li>
           </ol>
         </div>

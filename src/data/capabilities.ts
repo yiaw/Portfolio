@@ -11,9 +11,9 @@ export const capabilities: Capability[] = [
     level: "Pengalaman proyek",
     summary: "Antarmuka berbasis komponen dengan tipe yang ketat.",
     evidence: [
-      "Kedatangan, undangan digital dalam pengembangan, dibangun dengan TypeScript",
+      "Kedatangan, undangan digital yang situsnya live, dibangun dengan TypeScript",
       "Portofolio ini dibangun dengan React dan TypeScript",
-      "Halaman ini sendiri: mantra prosedural, kelabang 21 pasang kaki, tes otomatis sebelum rilis",
+      "Halaman ini sendiri: mantra prosedural, kelabang yang merayap mengikuti sentuhan, tes otomatis sebelum rilis",
     ],
     relatedExperience: [],
     relatedProjects: ["Kedatangan", "Portofolio ini"],
@@ -82,7 +82,7 @@ export const capabilities: Capability[] = [
     name: "Orkestrasi multi-agen AI",
     category: "Otomasi dan konten",
     level: "Pengalaman proyek",
-    summary: "Mengordinasikan puluhan agen AI dengan pembagian tugas berjenjang dan verifikasi bukti.",
+    summary: "Mengordinasikan banyak agen AI dengan pembagian tugas berjenjang dan verifikasi bukti.",
     evidence: [
       "Sistem orkestra multi-agen yang berjalan dan terus dikembangkan",
       "Log kerja realtime per pekerja, hasil dicek silang sebelum diterima",
@@ -93,16 +93,17 @@ export const capabilities: Capability[] = [
   },
   {
     id: "rust",
-    name: "Rust untuk aplikasi desktop",
-    category: "Pengembangan web",
+    name: "Rust desktop dan CLI",
+    category: "Aplikasi dan alat pengembang",
     level: "Pengalaman proyek",
-    summary: "Aplikasi desktop ringan yang hemat memori.",
+    summary: "Aplikasi desktop ringan dan alat CLI yang dirilis publik.",
     evidence: [
-      "Hampa, browser desktop Rust dan WebView2 yang jalan di laptop sendiri",
-      "Shell di bawah 1 MB dengan tab tidur hemat RAM",
+      "Hampa, browser desktop Rust dan WebView2 yang dipakai harian dan dirilis publik",
+      "Tab tidur hemat RAM dengan meter memori yang transparan",
+      "Hiji, CLI gabung repo dengan rilis binary dan checksum publik",
     ],
     relatedExperience: [],
-    relatedProjects: ["Hampa"],
+    relatedProjects: ["Hampa", "Hiji"],
     status: "verified",
   },
   {
@@ -114,7 +115,7 @@ export const capabilities: Capability[] = [
     evidence: [
       "Magang IT Support di Diskominfo Kota Sukabumi, Maret sampai Mei 2022",
       "Troubleshooting komputer dan jaringan, instalasi dan konfigurasi software",
-      "Sertifikasi KKNI Level II Teknik Komputer dan Jaringan dari BNSP",
+      "Pernah tersertifikasi KKNI Level II Teknik Komputer dan Jaringan dari BNSP, berlaku sampai 2026",
     ],
     relatedExperience: ["Magang IT Support, Diskominfo Kota Sukabumi"],
     relatedProjects: [],

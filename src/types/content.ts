@@ -1,4 +1,11 @@
-export type ProjectStatus = "Live" | "Eksperimen" | "Dalam pengembangan";
+export type ProjectStatus =
+  | "Live"
+  | "Eksperimen"
+  | "Dalam pengembangan"
+  | "Sudah bisa dipesan"
+  | "Live, bisa dipesan"
+  | "Dirilis publik"
+  | "Open source, terus dikembangkan";
 export type RepositoryVisibility = "public" | "private" | "none";
 export interface Project {
   id: string;

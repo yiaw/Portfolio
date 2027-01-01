@@ -13,8 +13,8 @@ const prompts = [
   "Ceritakan pengalaman IT Support-nya.",
   "Teknologi apa yang dipakai di portofolio ini?",
   "Apa yang sedang dipelajari Dikriana?",
-  "Karya apa saja yang sudah live?",
-  "Eksperimen apa yang bisa kucoba gratis?",
+  "Apa tiga karya utama Dikriana?",
+  "Gimana cara kontak Dikriana?",
   "Siapa Centipede?",
 ];
 const sectionLabels: Record<string, string> = {
@@ -23,7 +23,6 @@ const sectionLabels: Record<string, string> = {
   education: "pendidikan",
   contact: "kontak",
   projects: "karya",
-  eksperimen: "eksperimen",
 };
 const isStaticDeployment = import.meta.env.VITE_STATIC_DEPLOYMENT === "true";
 export function PortfolioAssistant({
@@ -56,7 +55,7 @@ export function PortfolioAssistant({
     } catch { /* abaikan */ }
     return [{
       role: "assistant",
-      text: "Halo, aku Centipede, AI penjaga portofolio ini. Tanya soal karya, eksperimen, pengalaman, atau kemampuan Dikriana, nanti kuantar ke bagian yang relevan.",
+      text: "Halo, aku Centipede, AI penjaga portofolio ini. Tanya soal tiga karya utama, pengalaman, kemampuan, atau cara kontak Dikriana, nanti kuantar ke bagian yang relevan.",
     }];
   });
   useEffect(() => {
